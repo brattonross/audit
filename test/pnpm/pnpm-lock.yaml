@@ -1,0 +1,21 @@
+lockfileVersion: '6.0'
+
+importers:
+  .:
+    dependencies:
+      lodash:
+        specifier: ^4.17.0
+        version: 4.17.20
+      tailwindcss:
+        specifier: ^4.3.0
+        version: 4.3.0
+
+packages:
+  /lodash@4.17.20:
+    resolution:
+      integrity: sha512-+c4o5FqUzCq4gWz9HMVxCBYFm/SR/ZQcLeMniPGFkXEJOwTFSIDLkq3jVbvoKFLdW4Mk8qrMby6yCCZBG2G1Cg==
+    dev: false
+  /tailwindcss@4.3.0:
+    resolution:
+      integrity: sha512-hk+TB1m+K8CYNrP6rjQaq/Y+4Zylwpa87mLYBKCunwnnQ9p+fHb7kmSfGqyEJoxF/O6CDyABWVFEafNSYKll+Q==
+    dev: false

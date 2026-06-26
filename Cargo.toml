@@ -8,5 +8,6 @@ clap = { version = "4.5.37", features = ["derive"] }
 semver = { version = "1.0.28", features = ["serde"] }
 serde = { version = "1.0.228", features = ["derive"] }
 serde_json = { version = "1.0.150" }
+serde_yaml = { version = "0.9.34" }
 rayon = { version = "1.10.0" }
 ureq = { version = "3.0.7", features = ["json"] }
