@@ -1,0 +1,12 @@
+[package]
+name = "audit"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5.37", features = ["derive"] }
+semver = { version = "1.0.28", features = ["serde"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = { version = "1.0.150" }
+rayon = { version = "1.10.0" }
+ureq = { version = "3.0.7", features = ["json"] }
